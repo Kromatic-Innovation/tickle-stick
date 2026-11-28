@@ -29,7 +29,7 @@ It intercepts inbound messages and triages them through a 4-tier pipeline:
 
 ## Branch policy
 
-- Feature work on `codex/feature/<topic>` branches off `develop`.
+- Fixes go on branches off `develop`.
 - Merge to `develop` with a merge commit.
 
 (Internal contributors: see `AGENTS.local.md` for the internal promotion model
